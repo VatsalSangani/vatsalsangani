@@ -1,6 +1,6 @@
 # Hi, I'm Vatsal Sangani 👋
 
-**AI Engineer** | LangGraph • RAG • Agentic AI | AWS Certified ML Engineer | MSc Warwick
+**AI Engineer** | 4 Years in ML • 3 Years in GenAI/LLM | AWS Certified ML Engineer | MSc Warwick
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vatsalsangani.in-blue?style=flat&logo=google-chrome)](https://www.vatsalsangani.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vats--sangani-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vats-sangani)
@@ -32,9 +32,9 @@ SHAP explainability for compliance auditing. React dashboard. Prometheus/Grafana
 ---
 
 ### 🏥 [WiseWell](https://github.com/VatsalSangani/Wise_Well_Chatbot_Lite) — Biomedical RAG System
-Production RAG system retrieving evidence from **252,316 PubMed abstracts** using hybrid FAISS + BM25 retrieval via AWS Bedrock.
+Production RAG system retrieving evidence from **252,316 PubMed abstracts** using Pinecone Vector Database retrieval via Claude Haiku.
+Faithfulness evaluation (Langfuse), improving answer reliability from **~0.45 to ~0.71**.
 Evolved architecture from fine-tuned BioBART (LoRA/PEFT) to production RAG.
-Memory-efficient singleton retriever with lru_cache on a 4GB server.
 
 `Python` `FAISS` `BM25` `AWS Bedrock` `FastAPI` `React` `LLM` `RAG` `LoRA/PEFT`
 
