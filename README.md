@@ -1,6 +1,6 @@
 # Hi, I'm Vatsal Sangani 👋
 
-**AI Engineer** | 4 Years in ML • 3 Years in GenAI/LLM | AWS Certified ML Engineer | MSc Warwick
+**AI/ML Engineer** | AI/ML Lead at WONDRx | AWS Certified ML Engineer | MSc Warwick
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vatsalsangani.in-blue?style=flat&logo=google-chrome)](https://www.vatsalsangani.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vats--sangani-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vats-sangani)
@@ -10,20 +10,20 @@
 
 ## 🚀 About Me
 
-I build production AI systems that actually work in the real world — not just notebooks and demos.
+Building AI systems that work in the real world.
 
+- 💼 AI/ML Lead at **WONDRx**, a health-tech company, building LLM agents, RAG pipelines and production ML systems
 - 🎓 MSc Computer Science — University of Warwick (2024)
 - 🏆 AWS Certified Machine Learning Engineer – Associate (MLA-C01)
 - 🔭 Specialised in **LangGraph multi-agent orchestration**, **RAG pipelines**, and **FastAPI backend development**
-- ☁️ All projects deployed on **AWS EC2** with full observability (Prometheus/Grafana) and CI/CD
-- 🌍 Based in London, UK | Open to AI Engineer & ML Engineer roles across UK and India
+- 🌍 Based in Mumbai, India
 
 ---
 
 ## 🏗️ Featured Projects
 
 ### 🛡️ [AML Sentinel](https://github.com/VatsalSangani/aml-sentiment) — Anti-Money Laundering Detection
-Production fintech ML system processing **31.9M financial transactions** via PySpark on AWS.
+Fintech ML system trained on **31.9M financial transactions** via PySpark on AWS.
 XGBoost + LightGBM ensemble achieving **AUC-ROC 0.9857** and **81.23% recall** on 6.3M test transactions.
 SHAP explainability for compliance auditing. React dashboard. Prometheus/Grafana monitoring. GitHub Actions CI/CD.
 
@@ -32,17 +32,17 @@ SHAP explainability for compliance auditing. React dashboard. Prometheus/Grafana
 ---
 
 ### 🏥 [WiseWell](https://github.com/VatsalSangani/Wise_Well_Chatbot_Lite) — Biomedical RAG System
-Production RAG system retrieving evidence from **252,316 PubMed abstracts** using Pinecone Vector Database retrieval via Claude Haiku.
-Faithfulness evaluation (Langfuse), improving answer reliability from **~0.45 to ~0.71**.
-Evolved architecture from fine-tuned BioBART (LoRA/PEFT) to production RAG.
+Biomedical RAG chatbot over about **619,000 PubMed abstract chunks**. Pinecone retrieves the evidence and Claude Haiku writes cited answers.
+Safety checks run before retrieval, and emergencies and refusals get fixed responses rather than LLM-generated ones.
+Langfuse tracing and automated evaluation. Began as a fine-tuned BioBART model before moving to RAG.
 
-`Python` `FAISS` `BM25` `AWS Bedrock` `FastAPI` `React` `LLM` `RAG` `LoRA/PEFT`
+`Python` `FastAPI` `Pinecone` `Claude API` `RAG` `SQLite` `Langfuse` `React` `AWS EC2`
 
 ---
 
 ### 🔍 [RepoGuard](https://github.com/VatsalSangani/repoguard) — Multi-Agent Code Security Scanner
-LangGraph multi-agent pipeline where **4 specialised agents** (Parser, Guardrails, Processor, Aggregator) coordinate security audit workflows via **MCP integrations**.
-Human-in-the-loop approval gates. 100% success rate capturing hidden secrets in stress testing. <$0.01 per audit.
+LangGraph pipeline: Parser → Guardrails → human approval → Router → **Python, SQL, JS/TS and JSON agents** → Aggregator. Security and lint tools run over **MCP**.
+At the approval step the user can approve, choose a safe scan that excludes sensitive files, or reject. **54 tests** run against real fixture repos.
 
 `Python` `LangGraph` `LangChain` `MCP` `OpenAI` `Streamlit` `AWS EC2`
 
@@ -71,7 +71,7 @@ End-to-end credit risk prediction with automated GitHub Actions CI/CD — auto-d
 
 ## 🛠️ Tech Stack
 
-**AI/LLM:** LangChain • LangGraph • RAG • FAISS • BM25 • Prompt Engineering • LoRA/PEFT • OpenAI API • AWS Bedrock • SHAP
+**AI/LLM:** LangChain • LangGraph • LangSmith • Langfuse • RAG • Pinecone • Claude API • MCP • FAISS • BM25 • Prompt Engineering • LoRA/PEFT • OpenAI API • AWS Bedrock • SHAP
 
 **ML/Data:** PyTorch • TensorFlow • XGBoost • LightGBM • scikit-learn • PySpark • Pandas • NumPy
 
@@ -92,8 +92,6 @@ End-to-end credit risk prediction with automated GitHub Actions CI/CD — auto-d
 ---
 
 ## 🤝 Let's Connect
-
-I'm actively looking for AI Engineer and ML Engineer roles in the **UK** and **India**.
 
 - 🌐 **Portfolio:** [vatsalsangani.in](https://www.vatsalsangani.in)
 - 💼 **LinkedIn:** [linkedin.com/in/vats-sangani](https://linkedin.com/in/vats-sangani)
